@@ -17,7 +17,7 @@ Here are some simple examples that you can perform in the msp_lang interpreter
 
 We defined functions as simple as possible with let statements 
 
-> Here’s a small function that adds two numbers:
+ Here’s a small function that adds two numbers:
 
 `let add = fn(a, b) { return a + b; };`
 
